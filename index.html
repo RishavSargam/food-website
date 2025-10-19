@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organify — Demo Landing</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Optional Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>Free shipping on orders over ₹999 • 30-day returns</div>
+      <div class="text-muted">Call us: +91 98765 43210</div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="#">Organify</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+        </ul>
+        <div class="d-flex align-items-center">
+          <button class="btn btn-outline-success me-2">Login</button>
+          <button class="btn btn-success">Cart (0)</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="hero" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <span class="badge-cta mb-3 d-inline-block">Fresh &amp; Organic</span>
+          <h1 class="display-5 fw-bold mt-2">Healthy &amp; Fresh Vegetables Delivered To Your Doorstep</h1>
+          <p class="lead text-muted">Farm-to-table produce — fresh fruits, vegetables, and organic groceries. Quality you can trust.</p>
+
+          <form class="row g-2 mt-4" id="postcodeForm">
+            <div class="col-8">
+              <input class="form-control" id="postcode" placeholder="Enter your postcode" aria-label="postcode">
+            </div>
+            <div class="col-4">
+              <button class="btn btn-success w-100" type="submit">Check Delivery</button>
+            </div>
+          </form>
+
+          <div class="d-flex gap-3 mt-4">
+            <div class="d-flex align-items-center">
+              <svg width="28" height="28" viewBox="0 0 16 16" class="me-2"><circle cx="8" cy="8" r="8" fill="#6bbf59"/></svg>
+              <div>
+                <div class="fw-bold">Organic</div>
+                <small class="text-muted">Natural &amp; fresh</small>
+              </div>
+            </div>
+            <div class="d-flex align-items-center">
+              <svg width="28" height="28" viewBox="0 0 16 16" class="me-2"><rect width="16" height="16" rx="4" fill="#f0ad4e"/></svg>
+              <div>
+                <div class="fw-bold">Fast Delivery</div>
+                <small class="text-muted">Within 24–48 hrs</small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-lg-6 text-center">
+          <!-- Replace with local image in images/ if you prefer -->
+          <img src="https://images.unsplash.com/photo-1506804881146-3b7a0e0f0c3a?q=80&w=900&auto=format&fit=crop" alt="vegetables" class="img-fluid rounded-3 shadow-sm hero-img">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features -->
+  <section id="features" class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card text-center p-4 h-100">
+            <h5>100% Organic</h5>
+            <p class="text-muted small">From certified farms</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card text-center p-4 h-100">
+            <h5>Best Quality</h5>
+            <p class="text-muted small">Picked fresh daily</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card text-center p-4 h-100">
+            <h5>Easy Returns</h5>
+            <p class="text-muted small">30-day money back</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Grid -->
+  <section id="products" class="py-5 bg-light">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+          <div class="section-title">Popular Products</div>
+          <small class="text-muted">Handpicked fresh vegetables</small>
+        </div>
+        <div>
+          <button class="btn btn-outline-secondary me-2">View all</button>
+          <button class="btn btn-primary custom">Shop now</button>
+        </div>
+      </div>
+
+      <div class="row g-3" id="productGrid">
+
+        <!-- Product card template (static) -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card p-3 h-100">
+            <img src="https://images.unsplash.com/photo-1607623814075-0f7b1e4af8b1?q=80&w=800&auto=format&fit=crop" class="img-fluid mb-3" alt="product">
+            <h6 class="mb-1">Fresh Broccoli</h6>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">₹79 / kg</div>
+              <button class="btn btn-sm btn-outline-success add-to-cart">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card p-3 h-100">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=800&auto=format&fit=crop" class="img-fluid mb-3" alt="product">
+            <h6 class="mb-1">Red Apples</h6>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">₹120 / kg</div>
+              <button class="btn btn-sm btn-outline-success add-to-cart">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card p-3 h-100">
+            <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?q=80&w=800&auto=format&fit=crop" class="img-fluid mb-3" alt="product">
+            <h6 class="mb-1">Fresh Carrots</h6>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">₹59 / kg</div>
+              <button class="btn btn-sm btn-outline-success add-to-cart">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="product-card p-3 h-100">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=800&auto=format&fit=crop" class="img-fluid mb-3" alt="product">
+            <h6 class="mb-1">Organic Lettuce</h6>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="price">₹49 / pc</div>
+              <button class="btn btn-sm btn-outline-success add-to-cart">Add</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials + Blog -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 mb-4">
+          <div class="card p-4 h-100">
+            <h5>What our customers say</h5>
+            <div id="testimonialCarousel" class="carousel slide mt-3" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <p class="text-muted">"Fresh veggies every time! The delivery is always on time and quality is top."</p>
+                  <div class="fw-bold">— Anjali</div>
+                </div>
+                <div class="carousel-item">
+                  <p class="text-muted">"Good variety and packaging. Love the subscription option."</p>
+                  <div class="fw-bold">— Rohit</div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-4 h-100">
+            <h5>Latest from our blog</h5>
+            <ul class="list-unstyled mt-3">
+              <li class="mb-3">
+                <div class="fw-bold">5 Ways to Keep Vegetables Fresh</div>
+                <small class="text-muted">Sep 10, 2025</small>
+              </li>
+              <li class="mb-3">
+                <div class="fw-bold">Benefits of Eating Organic</div>
+                <small class="text-muted">Aug 22, 2025</small>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="py-5 bg-success text-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h4 class="mb-2">Subscribe for fresh offers</h4>
+          <p class="mb-0">Sign up and get 10% off your first order.</p>
+        </div>
+        <div class="col-md-4">
+          <form class="d-flex" id="subscribeForm">
+            <input class="form-control me-2" id="subscribeEmail" placeholder="Enter your email" type="email">
+            <button class="btn btn-dark">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Organify</h5>
+          <p class="text-muted">Fresh produce delivered with care.</p>
+        </div>
+        <div class="col-md-2">
+          <h6>Shop</h6>
+          <ul class="list-unstyled text-muted small">
+            <li>Vegetables</li>
+            <li>Fruits</li>
+            <li>Groceries</li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6>Contact</h6>
+          <p class="small text-muted">support@organify.demo<br>+91 98765 43210</p>
+        </div>
+        <div class="col-md-3 text-end">
+          <p class="small text-muted">© 2025 Organify Demo</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
